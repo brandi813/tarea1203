@@ -1,0 +1,164 @@
+body{
+    background-color: red;
+}
+
+.padre{
+    background-color: yellow;
+    padding: 5px;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns:2fr  2fr 2fr;
+    grid-template-rows: 1fr 1fr 1fr 2fr 1fr 1fr;
+    grid-template-areas: 
+    "hijo1 hijo1  hijo1"
+    "hijo2 hijo3  hijo4"
+    "hijo5  hijo5 hijo6"
+    "hijo7  hijo8 hijo8"
+    /*"hijo9 hijo10  hijo11"
+    "hijo9 hijo10  hijo12";*/
+    "hijo9  adoptados adoptados"
+    "hijo9  adoptados adoptados";
+}
+.hijo1{
+    background-color: aqua;
+    grid-area: hijo1;
+}
+.hijo2{
+    background-color: aqua;
+    grid-area: hijo2;
+
+}
+.hijo3{
+    background-color: aqua;
+    grid-area: hijo3;
+}
+.hijo4{
+    background-color: aqua;
+    grid-area: hijo4;
+}
+.hijo5{
+    background-color: aqua;
+    grid-area: hijo5;
+}
+.hijo6{
+    background-color: aqua;
+    grid-area: hijo6;
+}
+.hijo7{
+    background-color: aqua;
+    grid-area: hijo7;
+}
+.hijo8{
+    background-color: aqua;
+    grid-area: hijo8;
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+}
+.hijo9{
+    background-color: aqua;
+    grid-area: hijo9;
+}
+
+.adoptados{
+    background-color: yellow;
+    grid-area: adoptados;
+    padding: 5px;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns:1fr 3fr ;
+    grid-template-rows:1fr 1fr ;
+    grid-template-areas: 
+    "hijo10 hijo11 hijo11"
+    "hijo10 hijo12 hijo12";
+
+}
+.hijo10{
+    background-color: aqua;
+    grid-area: hijo10;
+}
+.hijo11{
+    background-color: aqua;
+    grid-area: hijo11;
+}
+.hijo12{
+    background-color: aqua;
+    grid-area: hijo12;
+}
+.cara{
+    background-color: green;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    position: relative;
+}
+.oreja1{
+    position: absolute;
+    background-color:orange;
+    width: 50px;   
+    height: 80px;  
+    border-radius: 50%; 
+    left: -40px;  
+
+}
+.oreja2{
+    position: absolute;
+    background-color:orange;
+    width: 50px;   
+    height: 80px;  
+    border-radius: 50%;
+    left: 140px;
+}
+.cara2{
+    position: relative;
+    background-color: green;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    
+}
+.oreja11{
+    position: absolute;
+    background-color:orange;
+    width: 50px;   
+    height: 80px;  
+    border-radius: 50%; 
+    left: -40px; 
+}
+.oreja22{
+    position: absolute;
+    background-color:orange;
+    width: 50px;   
+    height: 80px;  
+    border-radius: 50%; 
+    left: 140px;
+
+}
+.ojo1{
+    background-color: black;
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 23px;
+    left: 30px;
+    border-radius: 50%; 
+    
+}
+.ojo2{
+    background-color: black;
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 23px;
+    left: 90px;
+    border-radius: 50%; 
+}
+.boca{
+    background-color: black;
+    width: 80px;
+    height: 40px;
+    position: absolute;
+    left: 35px ;
+    top: 90px;
+    border-radius: 50%; 
+}
